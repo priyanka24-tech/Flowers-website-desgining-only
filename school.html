@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Website</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+ <link rel="icon" type="image/x-icon"href="photos\co4.jpg">
+
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    color: skyblue;
+}
+
+/* Navigation Bar */
+.navbar{
+    list-style-type:none;
+    margin:0;
+    padding:0 20px;
+    background-color:whitesmoke;
+    display:flex;
+    align-items:center;
+}
+
+.logo{
+    margin-right:30px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    display:block;
+}
+
+.navbar li a{
+   
+    color:black;
+    text-align:center;
+    padding:25px 20px;
+    text-decoration:none;
+    font-size:16px;
+    
+}
+
+.nav-link.active {
+  color:black;
+   font-weight: bold;
+  
+}
+
+
+
+.navbar li a:hover{
+    background-color:rgba(255, 99, 71, 0.5)
+}
+.nav-link {
+  color: #333;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease;
+}
+
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.dropdown-content a{
+    display: block;
+    color: black;
+    padding: 12px 15px;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover{
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+ 
+
+/* Banner Image */
+.slider img {
+    display:block;
+    width:100%;
+    height:550px;
+    object-fit:cover;
+}
+
+.slider{
+    width:100%;
+    height:550px;
+    overflow:hidden;
+    position:relative;
+}
+
+.slider figure{
+    position:relative;
+    width:600%;   
+    margin:0;
+    left:0;
+    animation:slider 18s infinite;
+}
+.slide{
+    width:16.66%;
+    float:left;
+}
+.slide img{
+    width:100%;
+    height:550px;
+    object-fit:cover;
+}
+
+@keyframes slider{
+    0%,15%{left:0;}
+    20%,35%{left:-100%;}
+    40%,55%{left:-200%;}
+    60%,75%{left:-300%;}
+    80%,90%{left:-400%;}
+    95%,100%{left:-500%;}
+}
+
+
+
+.banner-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+.banner-content h1{
+    color:white;
+    font-size:40px;
+    margin-bottom:20px;
+    text-shadow:2px 2px 5px black;
+}
+
+.banner-btn{
+    padding:12px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background-color:white;
+    color:black;
+    cursor:pointer;
+}
+
+.banner-btn:hover{
+    background-color:#8b4513;
+}
+
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:30px;
+    background-color:brown;
+}
+
+.container div{
+    background-color:white;
+    width:220px;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.container h3{
+    font-size:18px;
+    margin-top:10px;
+    font-weight:normal;
+}
+.about-item{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    padding:70px 10%;
+    background:linear-gradient(135deg,#fff5f5,#ffe4e1);
+}
+
+.about-item img{
+    width:40%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.about-item img:hover{
+    transform:scale(1.05);
+}
+.about-text{
+    width:60%;
+}
+
+.about-text h2{
+     font-size:42px;
+    color:brown;
+    margin-bottom:20px;
+    position:relative;
+}
+.about-text h2::after{
+    content:"";
+    width:80px;
+    height:4px;
+    background:brown;
+    display:block;
+    margin-top:10px;
+}
+.about-text p{
+    font-size:18px;
+    line-height:1.9;
+    color:#444;
+}
+
+.categories{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+.categories button{
+    padding:  10px 20px;
+    border: 2px  solid purple;
+    background-color: whitesmoke;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+.categories button:hover{
+    background: palevioletred;
+    color: black;
+}
+.title{
+    text-align: center;
+    font-size:40px ;
+    color: brown;
+    margin: 60px 0 30px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    border-radius: 7px;
+}
+.card{
+     max-width: 260px;
+    background-color: brown;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(180, 86, 86, 0.1);
+    
+}
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+.card:hover{
+    transform:translateY(-8px);
+    background:lightyellow;
+}
+
+.button{
+    background-color:green;
+    border:none;
+    border-radius:8px;
+    color:white;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.button:hover{
+    background-color:lightgreen;
+}
+.Review{
+    text-align: center;
+    font-size:40px ;
+    color: brown;
+    margin: 60px 0 30px;
+    font-weight: bold;
+    text-decoration: underline;
+
+}
+
+.review-container{
+    display:inline-flex;
+    gap:30px;
+    padding:20px;
+    
+}
+
+.review-box{
+    width:320px;
+    min-width:320px;
+    background:#fff;
+    color:#000;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+    overflow:hidden;
+}
+
+.review-box:hover{
+    background-color: skyblue;
+     transform:scale(1.05);
+}
+
+
+.review-box h2{
+    margin-bottom: 15px;
+    color:brown;
+}
+
+
+   .review-box p{
+    font-size:15px;
+    line-height:1.6;
+    color:#444;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+
+.review-box:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+.contact-section{
+    padding:60px 10%;
+    background:#f8f8f8;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.contact-info{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-info h2,
+.contact-form h2{
+    color:brown;
+    margin-bottom:25px;
+}
+
+.info-box{
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.info-box i{
+    font-size:25px;
+    color:brown;
+    margin-top:5px;
+}
+
+.info-box h4{
+    margin:0;
+    color:#333;
+}
+
+.info-box p{
+    margin:5px 0;
+    color:#666;
+}
+
+.contact-form{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+}
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact-form textarea{
+    resize:none;
+}
+
+.contact-form button{
+    background:brown;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#8b4513;
+}
+
+
+iframe{
+    width: 100%;
+}
+
+.footer{
+    background:#5b0000;
+    color:#fff;
+    padding:60px 80px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:50px;
+}
+
+.footer-col{
+    flex:1;
+    min-width:250px;
+}
+
+.logo-box{
+    width:300px;
+    height:95px;
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.logo-box img{
+    width:90%;
+    height:auto;
+}
+
+.footer-text{
+    line-height:1.8;
+    font-size:16px;
+    color:#f2f2f2;
+}
+
+.footer-title{
+    font-size:18px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:20px;
+    text-transform:uppercase;
+    position:relative;
+}
+
+.footer-title::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-10px;
+    width:50px;
+    height:2px;
+    background:#ff7b00;
+}
+
+.footer-links{
+    list-style:none;
+    margin-top:25px;
+}
+
+.footer-links li{
+    margin-bottom:18px;
+}
+
+.footer-links li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.footer-links li a:hover{
+    color:#ff7b00;
+}
+
+.social-icons{
+    margin-top:30px;
+}
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:rgba(255,255,255,0.1);
+    color:#fff;
+    margin-right:10px;
+    font-size:20px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:#ff7b00;
+}
+
+.contact p{
+    margin-bottom:15px;
+    font-size:16px;
+    line-height:1.7;
+}
+
+.address{
+    margin-top:20px;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar li a{
+        padding: 12px;
+    }
+
+    .slider,
+    .slide img{
+        height: 300px;
+    }
+
+    .banner-content h1{
+        font-size: 24px;
+    }
+
+    .banner-btn{
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    .about-item{
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .about-item img{
+        width: 100%;
+    }
+
+    .about-text{
+        width: 100%;
+    }
+
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card{
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .review-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .review-box{
+        width: 90%;
+    }
+
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form{
+        width: 100%;
+    }
+
+    .categories{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .categories button{
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+
+
+<li class="search-box">
+    <input type="text" placeholder="Search flowers...">
+    <button>Search</button>
+</li>
+
+<ul class="navbar">
+    <li class="logo">
+        <img src="photos/flower logo.jpg" alt="Flower Logo">
+    </li>
+
+    <li><a href="school.html"class="nav-link active">Home</a></li>
+    <li><a href="aboutus.html"class="nav-link active">About Us</a></li>
+   <li class="dropdown">
+    <a href="#gallery" class="nav-link active">Gallery ▾</a>
+
+    <div class="dropdown-content">
+        <a href="#engagement">Engagement Flower</a>
+        <a href="#anniversary">Anniversary Flower</a>
+        <a href="#motherday">Mother Day Flower</a>
+        <a href="#common">Common Flower</a>
+    </div>
+</li>
+    <li><a href="viedos.html"class="nav-link active">Viedos</a></li>
+    <li><a href="#review"class="nav-link active">Customer Review</a></li>
+    <li><a href="#Contact"class="nav-link active">Contact</a></li>
+     <li><a href="regestration.html"class="nav-link active">Regestration</a></li>
+      <li><a href="Login.html"class="nav-link active">Login</a></li>
+</ul>
+
+<!-- Banner Section -->
+<header id="home">
+    <div class="slider">
+        <figure>
+            <div class="slide">
+        <img src="photos/home image.avif" alt="Company Banner">
+        </div>
+
+         <div class="slide">
+        <img src="photos/flower image 1.webp" alt="Company Banner">
+        </div>
+
+         <div class="slide">
+        <img src="photos/flower image 2.jpg" alt="Company Banner">
+        </div>
+
+         <div class="slide">
+        <img src="photos/f9.3.jpg" alt="Company Banner">
+        </div>
+
+         <div class="slide">
+        <img src="photos/f7.avif" alt="Company Banner">
+        </div>
+
+         <div class="slide">
+        <img src="photos/f9.2.png" alt="Company Banner">
+        </div>
+
+
+        </figure>
+        </div>
+
+         <div class="banner-content">
+            <h1>Beautiful Flowers For Every Occasion</h1>
+            <button class="banner-btn"><a href="shopnow.html">Shop Now</button></a>
+        </div>
+    </div>
+</header>
+
+
+    </div>
+</header>
+
+
+<div class="container">
+    <div>
+        350+
+        <h3>Total Engagement Flowers</h3>
+    </div>
+
+    <div>
+        12+
+        <h3>Total Anniversary Flowers</h3>
+    </div>
+
+    <div>
+        1000+
+        <h3>Total Mother's Day Flowers</h3>
+    </div>
+
+    <div>
+        87+
+        <h3>Total Common Flowers</h3>
+    </div>
+</div>
+
+
+
+<!---About us section-->
+
+<div class="about-item" id="about">
+  
+    <img src="photos/flower image 5.jpg" alt="" width="30%" height="20%">
+    <div class="about-text">
+        <h2>About us</h2>
+    <p>
+        "Flower power" is a famous phrase from the 1960s counterculture movement 
+        that symbolizes peace, love, and non-violent protest. Coined by Beat poet
+         Allen Ginsberg in 1965, the slogan encouraged anti-war demonstrators to 
+         hand out flowers to police and spectators as a way to disarm aggression
+    </p>
+    <p>
+          Our flower shop offers beautiful flowers for Engagements, Anniversaries,
+            Mother's Day, Birthdays, and many other special occasions. We are committed
+            to providing fresh flowers and excellent customer service.
+    </p>
+</div>
+</div>
+
+
+<!---Gallery Section-->
+<div class="categories">
+    <button>Engagement Flower</button>
+    <button>Anniversary Flower</button>
+    <button>Mother Day Flower</button>
+    <button>Common Flowers</button>
+</div>
+
+<div class="title">Engagement Flower</div>
+<div class="container">
+    <div class="card"><img src="photos/e1.jpg" alt="flower1"><p>Rs2000</p><a href="addtocart.html"><button class="button"> Add to Cart</button></a></p></div>
+    <div class="card"><img src="photos/e6.jpg" alt="flower1"><p>Rs2000</p><a href="addtocart.html"><button class="button"> Add to Cart</button></a></p></div>
+    <div class="card"><img src="photos/e7.jpg" alt="flower1"><p>Rs2000</p><a href="addtocart.html"><button class="button"> Add to Cart</button></a></p></div>
+    <div class="card"><img src="photos/e4.jpg" alt="flower1"><p>Rs2000</p><a href="addtocart.html"><button class="button"> Add to Cart</button></a></p></div>
+    <div class="card"><img src="photos/e5.jpg" alt="flower1"><p>Rs2000</p><a href="addtocart.html"><button class="button"> Add to Cart</button></a></p></div>
+    
+</div>
+
+<div class="title">Anniversary Flower</div>
+<div class="container">
+    <div class="card"><img src="photos/an1.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/an2.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/an3.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/an4.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/an5.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    
+</div>
+
+
+<div class="title">Mother Days Flower</div>
+<div class="container">
+    <div class="card"><img src="photos/mo1.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/mo2.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/mo3.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/mo4.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/mo5.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    
+</div>
+
+
+<div class="title">Common Flower</div>
+<div class="container">
+    <div class="card"><img src="photos/c1.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/co2.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/co3.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/co4.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    <div class="card"><img src="photos/co5.jpg" alt="flower1"><p>Rs2000</p><button class="button"> Add to Cart</button></p></div>
+    
+</div>
+
+<!-- Customer Review -->
+
+<div class="Review" id="review">Customer Review</div>
+<marquee scrollamount="10">
+
+
+<div class="review-container">
+ 
+    <div class="review-box">
+       <h2>Priyanka Gaikwad</h2>
+        <p>
+            Many users highlight that the flowers are vibrant,
+            fresh, and beautifully arranged. Buyers praise the
+            freshness of blooms and timely delivery.
+        </p>
+        
+    </div>
+
+    <div class="review-box">
+        <h2>Shubham Babar</h2>
+        <p>
+            Excellent flower quality and beautiful arrangements.
+            Delivery was on time and packaging was impressive.
+        </p>
+    </div>
+
+    <div class="review-box">
+        <h2>Sahil Kamble</h2>
+        <p>
+            Fresh flowers and great customer service.
+            The bouquet looked exactly like the website image.
+        </p>
+    </div>
+
+    <div class="review-box">
+        <h2>Anuja Jadhav</h2>
+        <p>
+            Wonderful experience. The flowers were fresh,
+            colorful, and perfect for special occasions.
+        </p>
+    </div>
+
+     <div class="review-box">
+        <h2>Anuja Jadhav</h2>
+        <p>
+            Wonderful experience. The flowers were fresh,
+            colorful, and perfect for special occasions.
+        </p>
+    </div>
+
+
+     <div class="review-box">
+        <h2>Anuja Jadhav</h2>
+        <p>
+            Wonderful experience. The flowers were fresh,
+            colorful, and perfect for special occasions.
+        </p>
+    </div>
+
+
+     <div class="review-box">
+        <h2>Anuja Jadhav</h2>
+        <p>
+            Wonderful experience. The flowers were fresh,
+            colorful, and perfect for special occasions.
+        </p>
+    </div>
+
+
+     <div class="review-box">
+        <h2>Anuja Jadhav</h2>
+        <p>
+            Wonderful experience. The flowers were fresh,
+            colorful, and perfect for special occasions.
+        </p>
+    </div>
+
+</div>
+</marquee>
+
+<!-- Contact Form Section -->
+<section class="contact-section" id="Contact">
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Address</h4>
+                    <p>Shiv Samartha Colony, Shahupuri, Satara</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+91 7387791221</p>
+                    <p>+91 4597894562</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>priyankagaikwad@gmail.com</p>
+                    <p>priyagaikwad@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Message</h2>
+
+            <form>
+                <input type="text" placeholder="Enter Your Name" required>
+
+                <input type="email" placeholder="Enter Your Email" required>
+
+                <textarea rows="6" placeholder="Write Your Message" required></textarea>
+
+                <button type="submit">Send Now</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!---google map -->
+ 
+       
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30408.05526986199!2d73.95921166766055!3d17.
+       69713376265451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.
+       1!3m3!1m2!1s0x3bc23909dda6aa33%3A0x73708a9cf1888e23!2sShahupuri%2C%20Satara%2C%20Maharashtra%20415002!5e0!3m2!1sen!2sin!4v1781854790010!5m2!1sen!2sin"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" target="_blank">shahupuri satara</iframe>
+    </body>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+    <div class="footer-container">
+<!---footer logo-->
+<div class="footer-col">
+<div class="logo-box">
+<img src="photos/flower logo.jpg" alt="Logo">
+</div>
+
+<p footer-text>
+Fresh Flowers | On-Time Delivery | 100% Satisfaction
+
+📍 Satara & Nationwide Shipping | 📞 +91-XXXXXXXXXX
+
+✉ support@floristindia.com
+
+[Privacy Policy] [Terms & Conditions] [Refund Policy]
+
+© 2026 Florist India. Crafted with care.
+</p>
+
+<div class="social-icons">
+<a href=""><i class="fa-brands fa-youtube"></i></a>
+<a href=""><i class="fa-brands fa-facebook"></i></a>
+<a href=""><i class="fa-brands fa-instagram"></i></a>
+<a href=""><i class="fa-solid fa-envelope"></i></a>
+<a href=""><i class="fa-brands fa-whatsapp"></i></a>
+<a href=""><i class="fa-solid fa-location-crosshairs"></i></a>
+</div>
+</div>
+<!-----course----->
+
+<div class="footer-col">
+    <h3 class="footer-title">Courses</h3>
+
+    <ul class="footer-links">
+                <li><a href="#">Engagement</a></li>
+                <li><a href="#">Anniversaries</a></li>
+                <li><a href="#">Mothers Day</a></li>
+            </ul>
+
+</div>
+ <!-- Quick Links -->
+        <div class="footer-col">
+            <h3 class="footer-title">Quick Links</h3>
+
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About-US</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Viedos</a></li>
+                <li><a href="#">Customer Review</a></li>
+                <li><a href="#">Regestration</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </div>
+
+         <!-- Contact -->
+        <div class="footer-col contact">
+            <h3 class="footer-title">Contact</h3>
+
+            <p>+91 7387791211 </p>
+            <p>+91 83578909876</p>
+            <p>+91 7890654432</p>
+
+            <div class="address">
+                <p>
+                    <strong>Address:</strong><br>
+                  shiv samartha colony shahupuri satara,plot no 11
+                </p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+</div>
+
+
+
+    </div>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
